@@ -1,0 +1,68 @@
+!DOCTYPE html>
+ <html lang="en">
+ <head> 
+<meta charset="UTF-8">
+ <title>Resume</title>
+ <style> 
+body { font-family: Arial, sans-serif; margin: 20px; }
+ img { width: 120px; border-radius: 50%; } 
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+ table, th, td { border: 1px solid black; padding: 8px; text-align: center; } a { color: blue; text-decoration: none; } 
+</style>
+ </head>
+ <body> 
+<h1>My Resume</h1>
+ <img src="profile.jpg" alt="Profile Photo">
+ <h3>Personal Details</h3>
+ <ul>
+ <li><b>Name:</b> Your Name</li> 
+<li><b>Email:</b> <a href="mailto:you@example.com">you@example.com</a></li>
+ <li><b>Website:</b> <a href="https://example.com" target="_blank">example.com</a></li>
+ </ul>
+ <h3>Education</h3> 
+<table>
+ <tr>
+ <th>Year</th>
+ <th>Course</th> 
+<th>Institute</th>
+ </tr> 
+<tr>
+ <td>2023</td>
+ <td>B.Sc Computer Science</td> 
+<td>ABC College</td> </tr> </table> <h3>Skills</...
+
+<h1>My Resume</h1>
+  <img src="profile.jpg" alt="Profile Photo">
+
+  <h3>Personal Details</h3>
+  <ul>
+    <li><b>Name:</b> Your Name</li>
+    <li><b>Email:</b> <a href="mailto:you@example.com">you@example.com</a></li>
+    <li><b>Website:</b> <a href="https://example.com" target="_blank">example.com</a></li>
+  </ul>
+
+  <h3>Education</h3>
+  <table>
+    <tr>
+      <th>Year</th>
+      <th>Course</th>
+      <th>Institute</th>
+    </tr>
+    <tr>
+      <td>2023</td>
+      <td>B.Sc Computer Science</td>
+      <td>ABC College</td>
+    </tr>
+  </table>
+
+  <h3>Skills</h3>
+  <ul>
+    <li>HTML5</li>
+    <li>CSS3</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <p><b>GitHub:</b> <a href="https://github.com/" target="_blank">https://github.com/</a></p>
+
+</body>
+</html>
